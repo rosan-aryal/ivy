@@ -7,7 +7,7 @@ const Hero = () => {
           autoPlay
           loop
           muted
-          src="/videos/new.mp4"
+          src="/videos/background.mp4"
         />
         <div className="absolute inset-0 bg-black/60" />
 
